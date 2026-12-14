@@ -8,13 +8,11 @@ Get Versa and Vivid: [Versa](https://quadadigital.net/en/versa/) · [Vivid](http
 
 ## Download
 
-The first release is being prepared.
-
 Open **[Releases](../../releases/latest)** and download the file for your computer.
 
 | Computer | File |
 |---|---|
-| Mac | `Q-A Server_mac_<version>.pkg` |
+| Mac | `Q-A Server_mac_<version>.dmg` |
 | Windows (x64) | `Q-A Server_windows-x64_<version>_setup.exe` |
 
 After installing, open Q/A Server, choose your folders with **Choose Folder…**, and scan the QR code under **Add to App (QR)** with Versa or Vivid.
@@ -25,4 +23,4 @@ This repository holds only the downloads.
 
 ---
 
-最初の版は準備中です。Q/A Server のダウンロードの置き場です。「Releases」から、使うパソコンに合うファイルをダウンロードしてください。入れた後は、Q/A Server を開いて「フォルダを選ぶ…」でフォルダを選び、「アプリに足す（QR）」の QR を Versa・Vivid で読んでください。外では VPN でつなぎます。NAS では、コンテナイメージ ghcr.io/quadadigital/qa-server:latest を使います。
+Q/A Server のダウンロードの置き場です。「Releases」から、使うパソコンに合うファイルをダウンロードしてください。入れた後は、Q/A Server を開いて「フォルダを選ぶ…」でフォルダを選び、「アプリに足す（QR）」の QR を Versa・Vivid で読んでください。外では VPN でつなぎます。NAS では、コンテナイメージ ghcr.io/quadadigital/qa-server:latest を使います。
